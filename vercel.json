@@ -1,0 +1,13 @@
+{
+  "installCommand": "pnpm install --frozen-lockfile",
+  "buildCommand": "pnpm run build",
+  "env": {
+    "VITE_AUTH_ENABLED": "true"
+  },
+  "crons": [
+    {
+      "path": "/api/cron-backup",
+      "schedule": "0 2 * * *"
+    }
+  ]
+}

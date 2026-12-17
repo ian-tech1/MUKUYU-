@@ -1,0 +1,11 @@
+node_modules/
+dist/
+build/
+.output/
+.vercel/
+desktop-dist/
+desktop-runtime/
+desktop-migrations/
+.env
+.env.*
+!.env.example
